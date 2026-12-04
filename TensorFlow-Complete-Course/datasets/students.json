@@ -1,0 +1,50 @@
+[
+  {
+    "student_id": 101,
+    "name": "Ali",
+    "study_hours": 2.5,
+    "attendance": 65,
+    "marks": 48,
+    "passed": 0
+  },
+  {
+    "student_id": 102,
+    "name": "Ayesha",
+    "study_hours": 6.5,
+    "attendance": 92,
+    "marks": 88,
+    "passed": 1
+  },
+  {
+    "student_id": 103,
+    "name": "Bilal",
+    "study_hours": 4.0,
+    "attendance": 78,
+    "marks": 66,
+    "passed": 1
+  },
+  {
+    "student_id": 104,
+    "name": "Hina",
+    "study_hours": 1.5,
+    "attendance": 55,
+    "marks": 35,
+    "passed": 0
+  },
+  {
+    "student_id": 105,
+    "name": "Usman",
+    "study_hours": 7.5,
+    "attendance": 96,
+    "marks": 93,
+    "passed": 1
+  },
+  {
+    "student_id": 106,
+    "name": "Zara",
+    "study_hours": 5.0,
+    "attendance": 84,
+    "marks": 76,
+    "passed": 1
+  }
+]

@@ -1,0 +1,9 @@
+size_sqft,bedrooms,city,price_lakhs
+1000.0,2.0,Karachi,62.0
+1200.0,3.0,lahore,78.0
+,3.0,Karachi,80.0
+1500.0,,Islamabad,102.0
+1500.0,,Islamabad,102.0
+1800.0,4.0,,125.0
+2000.0,4.0,Lahore,140.0
+9500.0,4.0,Karachi,999.0

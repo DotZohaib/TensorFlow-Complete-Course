@@ -1,0 +1,4 @@
+product,price_pkr,in_stock
+Laptop,125000,True
+Mouse,2500,True
+Keyboard,5500,False
